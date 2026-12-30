@@ -4,4 +4,4 @@ Công cụ tạo chuỗi phím hiển thị văn bản (bao gồm tiếng Việt
 
 ## Cấu trúc thư mục
 - `lekimlam.spell_gen.py`: Script sinh chuỗi phím theo 2 luồng (`image1` và `tool_spell`).
-- `Tool-spell-on-CASIO-fx-580VN_X/`: Bảng mã ký tự (`lekimlam.chars_hex.txt`, `lekimlam.chars_key.txt`, `lekimlam.takechars.txt`) và mã nguồn gốc (`lekimlam.tool_spell.py`) của **White & AxesMC**.
+- `tool spell casio bylekimlam/`: Bảng mã ký tự (`lekimlam.chars_hex.txt`, `lekimlam.chars_key.txt`, `lekimlam.takechars.txt`) và mã nguồn gốc (`lekimlam.tool_spell.py`, `Tool-spell-on-CASIO-fx-580VN_X` của **White & AxesMC**).

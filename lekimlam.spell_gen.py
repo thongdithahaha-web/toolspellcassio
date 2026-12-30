@@ -3,7 +3,7 @@ import os
 import re
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-SPELL_DIR = os.path.join(BASE_DIR, "Tool-spell-on-CASIO-fx-580VN_X", "Tool - Spell")
+SPELL_DIR = os.path.join(BASE_DIR, "tool spell casio bylekimlam", "Tool - Spell")
 
 
 def load_spell_module():

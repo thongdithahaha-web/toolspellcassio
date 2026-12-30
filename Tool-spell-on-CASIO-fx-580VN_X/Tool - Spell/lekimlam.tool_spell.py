@@ -287,9 +287,9 @@ def build_zero_key(num):
     if num == 1:
         return "[0]"
     return f"([0])×{num}"
-chars_hex = read_file("chars_hex.txt")
-hex_key = read_file("hex_key.txt")
-chars_key = read_file("chars_key.txt")
+chars_hex = read_file("lekimlam.chars_hex.txt")
+hex_key = read_file("lekimlam.takechars.txt")
+chars_key = read_file("lekimlam.chars_key.txt")
 while True:
     text_spell = input("Enter text:")
     if len(text_spell) > 17:

@@ -7,11 +7,10 @@ SPELL_DIR = os.path.join(BASE_DIR, "Tool-spell-on-CASIO-fx-580VN_X", "Tool - Spe
 
 
 def load_spell_module():
-    """Load tool_spell.py definitions without entering its interactive loop."""
-    path = os.path.join(SPELL_DIR, "tool_spell.py")
+    """Load lekimlam.tool_spell.py definitions without entering its interactive loop."""
+    path = os.path.join(SPELL_DIR, "lekimlam.tool_spell.py")
     with open(path, encoding="utf-8") as f:
         src = f.read()
-    src = src.replace("hex_key.txt", "takechars.txt")
     head = src.split("while True:")[0]
     cwd = os.getcwd()
     try:

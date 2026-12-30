@@ -77,6 +77,6 @@
 ## 3. Sinh thêm chuỗi khác bằng Python
 
 ```powershell
-python .\spell_gen.py --text "chuỗi_của_bạn"
-python .\spell_gen.py --method tool_spell --text "chuỗi_của_bạn"
+python .\lekimlam.spell_gen.py --text "chuỗi_của_bạn"
+python .\lekimlam.spell_gen.py --method tool_spell --text "chuỗi_của_bạn"
 ```
